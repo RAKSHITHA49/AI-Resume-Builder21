@@ -1,0 +1,41 @@
+:root {
+  /* 4-color palette only */
+  --bg: #F7F6F3;           /* off-white background */
+  --text: #1a1a1a;         /* primary text */
+  --muted: #6b6b6b;        /* secondary text, borders */
+  --accent: hsl(168, 60%, 40%);  /* teal default, overridden by theme */
+
+  /* Spacing scale: 8 / 16 / 24 / 40 / 64px */
+  --space-8: 8px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-40: 40px;
+  --space-64: 64px;
+
+  --radius: 8px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Source Sans 3', -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+/* Serif headings with generous spacing */
+h1, h2, h3, .heading-serif {
+  font-family: 'Lora', Georgia, serif;
+  letter-spacing: 0.02em;
+  line-height: 1.3;
+}
+
+code, .mono {
+  font-family: ui-monospace, monospace;
+}
